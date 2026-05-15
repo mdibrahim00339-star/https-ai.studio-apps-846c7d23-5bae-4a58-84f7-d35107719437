@@ -1,0 +1,17 @@
+{
+  "name": "MT Adda - Fitment Guide",
+  "short_name": "MT Adda",
+  "description": "Mobile accessories compatibility checker",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#22C55E",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5432/5432363.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

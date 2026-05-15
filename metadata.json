@@ -1,0 +1,6 @@
+{
+  "name": "MT Adda",
+  "description": "Smart compatibility checker for mobile accessories. Find which tempered glass or covers fit your phone model.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
